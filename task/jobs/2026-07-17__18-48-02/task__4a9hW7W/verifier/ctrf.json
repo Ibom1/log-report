@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784324896.5565886,
+            "stop": 1784324896.606663
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_criterion_1_report_exists_and_valid_json",
+                "status": "passed",
+                "duration": 0.0022434909999446973,
+                "start": 1784324896.574419,
+                "stop": 1784324896.577244,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_2_total_requests_correct",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0024790779999648294,
+                "start": 1784324896.5775683,
+                "stop": 1784324896.6004975,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_criterion_2_total_requests_correct():\n        \"\"\"instruction.md criterion 2: total_requests equals the exact number\n        of non-blank lines in /app/access.log.\"\"\"\n        data = json.loads(REPORT.read_text())\n        expected = _expected()\n        assert \"total_requests\" in data, \"report.json missing 'total_requests'\"\n>       assert data[\"total_requests\"] == expected[\"total_requests\"]\nE       assert 7 == 6\n\n/tests/test_outputs.py:44: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_3_unique_ips_correct",
+                "status": "passed",
+                "duration": 0.0019748389998994753,
+                "start": 1784324896.6008124,
+                "stop": 1784324896.6032364,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_4_top_path_correct",
+                "status": "passed",
+                "duration": 0.0019959659999813084,
+                "start": 1784324896.6035328,
+                "stop": 1784324896.6059706,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
